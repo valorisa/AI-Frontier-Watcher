@@ -7,7 +7,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
-    "sha256": "c445f487dfb8eabc92744596e6c3fbd0844b8655f9a6a62b3e3a48cfd8d40d1f"
+    "sha256": "d80eba75b0e7ac9f2960751e076df5b1b12e3b0f9fbc8b50fe12a8af12afbae0"
   },
   "openai-astra-api": {
     "provider": "OpenAI",
@@ -17,7 +17,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "GPT-6 Astra Model | OpenAI API",
-    "sha256": "6dd2657c9eb119c6a1486a43ac3cbf83ce7a48d5cc8f2b1cb1b183d1043f7fe5"
+    "sha256": "48118f5890a4ca44ed073233c58abb1c51b3dfffe26e349be1f302ab391b1ccb"
   },
   "openai-chatgpt-models": {
     "provider": "OpenAI",
@@ -27,7 +27,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "GPT-6 and other models in ChatGPT | OpenAI Help Center",
-    "sha256": "a3bbcee9d619879fc872759e75221f2bb5dc2075fbf8c9e9007fc2447a103f26"
+    "sha256": "79dea7cee3d6018a74ade0a59ddaa7cc1c03ee64fad004629d833ab4e258d72f"
   },
   "anthropic-news": {
     "provider": "Anthropic",
@@ -37,7 +37,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "Newsroom \\ Anthropic",
-    "sha256": "af8c7e601d684780514075b0aa73f2893123fe0d75b82c00611a784ce76e6c9e"
+    "sha256": "f8f728a189e6854041e6d4f65fb304ea2820da636276638a1392aeb1e4e103e9"
   },
   "google-gemini-models": {
     "provider": "Google",
@@ -47,7 +47,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "Models - Gemini API | Google AI Studio",
-    "sha256": "44a55ee709e920ca9a8ecd4cd4626cf0374f1adc7ff58a807d5e3fc4dc0d06e0"
+    "sha256": "6eae84fda829abaf076d57d1027fbbb64945ba7c62d23556d5e0b7f6660e01fe"
   },
   "xai-models": {
     "provider": "xAI",
@@ -57,7 +57,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "Grok Models & Pricing | SpaceXSI Docs",
-    "sha256": "eef6adff1f21235e8aec489ca3fd843ff71841c51decba364567defd58957fc1"
+    "sha256": "73e848b6b719634220ecea6b51228996d87bb89b494b394dfc4272fc65bb2938"
   },
   "microsoft-foundry-models": {
     "provider": "Microsoft",
@@ -67,7 +67,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "Foundry Models sold by Azure - Microsoft Foundry | Microsoft Learn",
-    "sha256": "136e5b1d93615fb06478a399323d38ef1f8979ca9c6c25c425b4291b1fb0581b"
+    "sha256": "b44c415fa23733d4957e73dfa2aeb558fab03eccd211fd712bade8cc307e1c2d"
   },
   "openrouter-astra": {
     "provider": "OpenRouter",
@@ -77,7 +77,7 @@
     "status": 200,
     "status_class": "accessible",
     "title": "GPT-6 Astra - API Pricing & Benchmarks | OpenRouter",
-    "sha256": "429d8e7552bc7a8eeb67b962ebac96e4c678d7e2378852b84edf05dd59361e07"
+    "sha256": "c98ee31b0bfc27f39ceb1ff6ba83e1db507bcd971e18ca523b9d1290d8a43277"
   },
   "artificial-analysis-models": {
     "provider": "Artificial Analysis",
@@ -87,6 +87,6 @@
     "status": 200,
     "status_class": "accessible",
     "title": "Comparison of AI Models across Intelligence, Performance, and Price | Artificial Analysis",
-    "sha256": "1e5f6456ed434a3131c04ee2ed5549b5a0db4517c8d37177df558c8eaf00f47c"
+    "sha256": "a82b00cb8486bf3dd249030914e6d423184b06c744c0dffa6d1237ab489d02c1"
   }
 }
